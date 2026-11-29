@@ -1,0 +1,42 @@
+name: Deploy Puzzlibris
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Prepare public site
+        shell: bash
+        run: |
+          mkdir _pages
+          if [[ -f site/index.html ]]; then
+            cp -a site/. _pages/
+          else
+            echo "4727cd6abc193501730346d00bfe85d2ca50cb9fc37ab10a6f63a23a1e58effe  site/puzzlibris-public.tgz" | sha256sum --check
+            tar -xzf site/puzzlibris-public.tgz -C _pages
+          fi
+          test -f _pages/index.html
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _pages
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4

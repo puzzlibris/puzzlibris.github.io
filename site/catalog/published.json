@@ -159,6 +159,38 @@
       "featured": false,
       "demo": false,
       "art": ""
+    },
+    {
+      "id": "anxiolytics-and-hypnotics-b5c7551c9de7",
+      "path": "medicine/anxiolytics-and-hypnotics-b5c7551c9de7",
+      "title": "Anxiolytics and Hypnotics",
+      "description": "Annotated pharmacology lecture slides covering medications discussed in relation to anxiety and insomnia, with learning objectives, drug classifications, mechanisms of action, and figures.",
+      "category": "medicine",
+      "type": "PDF",
+      "language": "en",
+      "author": "Uncredited",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "content": "",
+      "extracted": "",
+      "keywords": [
+        "pharmacology",
+        "anxiety",
+        "insomnia",
+        "anxiolytics",
+        "hypnotics",
+        "benzodiazepines"
+      ],
+      "collections": [],
+      "preview": "https://drive.google.com/file/d/1yv6vfTjINV4Hgeq2unCLalPLD4ctPTim/view",
+      "download": "https://drive.google.com/uc?export=download&id=1yv6vfTjINV4Hgeq2unCLalPLD4ctPTim",
+      "provider": "google-drive",
+      "date": "2026-11-30",
+      "status": "approved",
+      "approvedLinks": true,
+      "featured": false,
+      "demo": false,
+      "art": "",
+      "sha256": "b5c7551c9de7997a371618860cb4f7fa2bc5eb5c39ee32a70e66f9e7592842f7"
     }
   ],
   "categories": [

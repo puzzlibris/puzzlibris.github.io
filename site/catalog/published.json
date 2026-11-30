@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "types": [
+    "Article",
+    "PDF",
+    "Word",
+    "PowerPoint",
+    "Excel",
+    "Image",
+    "Video",
+    "Audio",
+    "Text",
+    "External link",
+    "Other"
+  ],
+  "resources": [
+    {
+      "id": "cranial-nerves",
+      "path": "medicine/anatomy/cranial-nerves",
+      "title": "Cranial Nerves",
+      "description": "A short study guide to recalling the twelve cranial nerves in sequence.",
+      "category": "anatomy",
+      "type": "Article",
+      "language": "en",
+      "author": "Puzzlibris",
+      "rights": "Original Puzzlibris demonstration text",
+      "content": "The twelve cranial nerves are numbered in sequence using Roman numerals. Start by learning their names in order, then use a labeled diagram to connect the names to their location.\n\nI Olfactory · II Optic · III Oculomotor · IV Trochlear · V Trigeminal · VI Abducens · VII Facial · VIII Vestibulocochlear · IX Glossopharyngeal · X Vagus · XI Accessory · XII Hypoglossal.\n\nStudy exercise: write the numerals from I to XII, recall the names without looking, then mark the ones you missed.",
+      "extracted": "",
+      "keywords": [
+        "anatomy",
+        "neuroanatomy",
+        "study guide"
+      ],
+      "collections": [
+        "starting-points"
+      ],
+      "preview": "",
+      "download": "",
+      "provider": "inline",
+      "date": "2026-11-27",
+      "status": "approved",
+      "approvedLinks": false,
+      "featured": true,
+      "demo": true,
+      "art": "atlas"
+    },
+    {
+      "id": "reading-a-primary-source",
+      "path": "history/reading-a-primary-source",
+      "title": "Reading a Primary Source",
+      "description": "A practical method for reading an old letter, map or newspaper with care.",
+      "category": "history",
+      "type": "Article",
+      "language": "en",
+      "author": "Puzzlibris",
+      "rights": "Original Puzzlibris demonstration text",
+      "content": "Start by writing down what the source actually says or shows. Record its date, author, intended audience and physical form where you can identify them.\n\nNext, separate observation from inference. A claim about the author's intention needs a different kind of evidence from a description of the ink or wording.\n\nKeep a note of what is missing. Compare your first interpretation with another source from the same period and see what changes.",
+      "extracted": "",
+      "keywords": [
+        "archives",
+        "history",
+        "primary sources",
+        "historiography"
+      ],
+      "collections": [
+        "field-notes"
+      ],
+      "preview": "",
+      "download": "",
+      "provider": "inline",
+      "date": "2026-11-28",
+      "status": "approved",
+      "approvedLinks": false,
+      "featured": true,
+      "demo": true,
+      "art": "history"
+    },
+    {
+      "id": "botanical-field-notes",
+      "path": "science/botanical-field-notes",
+      "title": "Botanical Field Notes",
+      "description": "A simple notebook method for observing plants and recording what you see.",
+      "category": "science",
+      "type": "Article",
+      "language": "en",
+      "author": "Puzzlibris",
+      "rights": "Original Puzzlibris demonstration text",
+      "content": "Choose a plant you can observe without disturbing it. Write down the date, habitat and light conditions, then sketch the overall shape.\n\nLook at how the leaves attach to the stem. Note whether they are opposite or alternate, and sketch a representative leaf with a scale.\n\nKeep possible identifications in a separate line from the characteristics you observed. Revisit the plant later to see how it changes over time.",
+      "extracted": "",
+      "keywords": [
+        "botany",
+        "observation",
+        "field journal",
+        "nature"
+      ],
+      "collections": [
+        "field-notes"
+      ],
+      "preview": "",
+      "download": "",
+      "provider": "inline",
+      "date": "2026-11-29",
+      "status": "approved",
+      "approvedLinks": false,
+      "featured": true,
+      "demo": true,
+      "art": "botany"
+    },
+    {
+      "id": "building-a-study-index",
+      "path": "education/building-a-study-index",
+      "title": "Building a Study Index",
+      "description": "Turn a pile of notes into a small, searchable index you can keep using.",
+      "category": "education",
+      "type": "Article",
+      "language": "en",
+      "author": "Puzzlibris",
+      "rights": "Original Puzzlibris demonstration text",
+      "content": "Give each note a short descriptive title. Write down its subject, date and a few words you might use to find it again.\n\nKeep one index entry per note or document. Link to the original and add a sentence about what you actually found useful.\n\nWhen two entries cover the same topic, connect them with a shared keyword. Update the index whenever you review the material.",
+      "extracted": "",
+      "keywords": [
+        "notes",
+        "organization",
+        "learning"
+      ],
+      "collections": [
+        "starting-points"
+      ],
+      "preview": "",
+      "download": "",
+      "provider": "inline",
+      "date": "2026-11-30",
+      "status": "approved",
+      "approvedLinks": false,
+      "featured": false,
+      "demo": true,
+      "art": "history"
+    },
+    {
+      "id": "scale-and-sampling-in-field-notes-9125bc9e41ab",
+      "path": "science/scale-and-sampling-in-field-notes-9125bc9e41ab",
+      "title": "Scale and Sampling in Field Notes",
+      "description": "Practice repeatable field observations by counting leaves in equal-sized plots, recording the conditions for each count, and comparing results without generalizing beyond the area sampled.",
+      "category": "science",
+      "type": "PDF",
+      "language": "en",
+      "author": "Puzzlibris",
+      "rights": "Original Puzzlibris educational handout, authorized for public publication",
+      "content": "",
+      "extracted": "",
+      "keywords": [],
+      "collections": [],
+      "preview": "https://drive.google.com/file/d/1OpdewqOS4iaWqIXcOrLl5VD3JyI97AoZ/view",
+      "download": "https://drive.google.com/uc?export=download&id=1OpdewqOS4iaWqIXcOrLl5VD3JyI97AoZ",
+      "provider": "google-drive",
+      "date": "2026-11-30",
+      "status": "approved",
+      "approvedLinks": true,
+      "featured": false,
+      "demo": false,
+      "art": ""
+    }
+  ],
+  "categories": [
+    {
+      "id": "education",
+      "name": "Education",
+      "parent": "",
+      "icon": "book",
+      "description": "Learning methods, teaching and reference guides."
+    },
+    {
+      "id": "medicine",
+      "name": "Health & Medicine",
+      "parent": "",
+      "icon": "medicine",
+      "description": "The study of the human body and health."
+    },
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "parent": "medicine",
+      "icon": "medicine",
+      "description": "The structure of the human body."
+    },
+    {
+      "id": "business",
+      "name": "Business & Economics",
+      "parent": "",
+      "icon": "business",
+      "description": "Organizations, markets and the decisions that shape them."
+    },
+    {
+      "id": "technology",
+      "name": "Technology & Programming",
+      "parent": "",
+      "icon": "code",
+      "description": "Computing, engineering and digital tools."
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "parent": "",
+      "icon": "science",
+      "description": "Scientific observation and the natural world."
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "parent": "",
+      "icon": "math",
+      "description": "Numbers, patterns and mathematical reasoning."
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "parent": "",
+      "icon": "leaf",
+      "description": "Ecosystems, climate and stewardship."
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "parent": "",
+      "icon": "history",
+      "description": "The past and the sources that document it."
+    },
+    {
+      "id": "arts",
+      "name": "Arts & Culture",
+      "parent": "",
+      "icon": "arts",
+      "description": "Creative work and cultural heritage."
+    },
+    {
+      "id": "humanities",
+      "name": "Humanities",
+      "parent": "",
+      "icon": "history",
+      "description": "Language, ideas and human experience."
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "parent": "",
+      "icon": "science",
+      "description": "Methods, evidence and scholarly practice."
+    },
+    {
+      "id": "general-knowledge",
+      "name": "General Knowledge",
+      "parent": "",
+      "icon": "globe",
+      "description": "Introductions and useful reference material."
+    }
+  ],
+  "collections": [
+    {
+      "id": "field-notes",
+      "name": "Field Notes",
+      "description": "Short practical exercises in reading, observation and reasoning."
+    },
+    {
+      "id": "starting-points",
+      "name": "Starting Points",
+      "description": "Compact introductions for curious readers."
+    }
+  ]
+}

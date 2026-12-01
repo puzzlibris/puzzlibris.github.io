@@ -1,6 +1,34 @@
 {
   "resources": [
     {
+      "id": "renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf",
+      "title": "Renal Histology: Nephron and Glomerular Filtration Barrier",
+      "description": "Lecture slides on nephron divisions, renal corpuscle structure, podocytes, and the three layers of the glomerular filtration barrier, with histology images and diagrams.",
+      "author": "A. Prof. Dr. Ruzanna",
+      "keywords": [
+        "renal histology",
+        "nephron",
+        "renal corpuscle",
+        "glomerulus",
+        "filtration barrier",
+        "podocytes"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-01",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy/view",
+      "download": "https://drive.google.com/uc?export=download&id=1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
       "id": "scale-and-sampling-in-field-notes-9125bc9e41ab",
       "title": "Scale and Sampling in Field Notes",
       "description": "Practice repeatable field observations by counting leaves in equal-sized plots, recording the conditions for each count, and comparing results without generalizing beyond the area sampled.",

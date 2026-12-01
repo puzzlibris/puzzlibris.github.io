@@ -191,6 +191,38 @@
       "demo": false,
       "art": "",
       "sha256": "b5c7551c9de7997a371618860cb4f7fa2bc5eb5c39ee32a70e66f9e7592842f7"
+    },
+    {
+      "id": "renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf",
+      "path": "medicine/renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf",
+      "title": "Renal Histology: Nephron and Glomerular Filtration Barrier",
+      "description": "Lecture slides on nephron divisions, renal corpuscle structure, podocytes, and the three layers of the glomerular filtration barrier, with histology images and diagrams.",
+      "category": "medicine",
+      "type": "PDF",
+      "language": "en",
+      "author": "A. Prof. Dr. Ruzanna",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "content": "",
+      "extracted": "",
+      "keywords": [
+        "renal histology",
+        "nephron",
+        "renal corpuscle",
+        "glomerulus",
+        "filtration barrier",
+        "podocytes"
+      ],
+      "collections": [],
+      "preview": "https://drive.google.com/file/d/1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy/view",
+      "download": "https://drive.google.com/uc?export=download&id=1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy",
+      "provider": "google-drive",
+      "date": "2026-12-01",
+      "status": "approved",
+      "approvedLinks": true,
+      "featured": false,
+      "demo": false,
+      "art": "",
+      "sha256": "4b8cc51473bfbbcb8b65b90798b657c8ab802c05c0ff42f37f0df3abf6025bb7"
     }
   ],
   "categories": [

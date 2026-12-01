@@ -223,6 +223,37 @@
       "demo": false,
       "art": "",
       "sha256": "4b8cc51473bfbbcb8b65b90798b657c8ab802c05c0ff42f37f0df3abf6025bb7"
+    },
+    {
+      "id": "kidney-anatomy-2cc63ef4c00d",
+      "path": "medicine/anatomy/kidney-anatomy-2cc63ef4c00d",
+      "title": "Kidney Anatomy: Structure, Relations and Blood Supply",
+      "description": "Scanned anatomy slides covering kidney position and structure, its relations and coverings, radiological views, renal vessels, and nerve supply, with labeled illustrations and clinical notes.",
+      "category": "anatomy",
+      "type": "PDF",
+      "language": "en",
+      "author": "Uncredited",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "content": "",
+      "extracted": "",
+      "keywords": [
+        "kidney",
+        "renal anatomy",
+        "renal vessels",
+        "renal fascia",
+        "urography"
+      ],
+      "collections": [],
+      "preview": "https://drive.google.com/file/d/19m2Q9494l3_ewIfGFoU3S81nbhlFY27h/view",
+      "download": "https://drive.google.com/uc?export=download&id=19m2Q9494l3_ewIfGFoU3S81nbhlFY27h",
+      "provider": "google-drive",
+      "date": "2026-12-01",
+      "status": "approved",
+      "approvedLinks": true,
+      "featured": false,
+      "demo": false,
+      "art": "",
+      "sha256": "2cc63ef4c00d7eef8d58b7760b9c586cde3ea496743f617da97b1e13caa20d5c"
     }
   ],
   "categories": [

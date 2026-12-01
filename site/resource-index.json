@@ -29,6 +29,34 @@
       "text": ""
     },
     {
+      "id": "kidney-anatomy-2cc63ef4c00d",
+      "title": "Kidney Anatomy: Structure, Relations and Blood Supply",
+      "description": "Scanned anatomy slides covering kidney position and structure, its relations and coverings, radiological views, renal vessels, and nerve supply, with labeled illustrations and clinical notes.",
+      "author": "Uncredited",
+      "keywords": [
+        "kidney",
+        "renal anatomy",
+        "renal vessels",
+        "renal fascia",
+        "urography"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-01",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/19m2Q9494l3_ewIfGFoU3S81nbhlFY27h/view",
+      "download": "https://drive.google.com/uc?export=download&id=19m2Q9494l3_ewIfGFoU3S81nbhlFY27h",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/kidney-anatomy-2cc63ef4c00d/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
+      "text": ""
+    },
+    {
       "id": "scale-and-sampling-in-field-notes-9125bc9e41ab",
       "title": "Scale and Sampling in Field Notes",
       "description": "Practice repeatable field observations by counting leaves in equal-sized plots, recording the conditions for each count, and comparing results without generalizing beyond the area sampled.",

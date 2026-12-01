@@ -2,20 +2,32 @@
 (() => {
   "use strict";
   const id = document.documentElement.dataset.analyticsId || "";
+  const testTraffic = new URLSearchParams(location.search).has("puzzlibris_test");
   const enabled = /^G-[A-Z0-9]+$/.test(id) && location.protocol === "https:" &&
-    location.hostname === "puzzlibris.github.io" && !new URLSearchParams(location.search).has("puzzlibris_test") &&
-    navigator.globalPrivacyControl !== true && navigator.doNotTrack !== "1";
+    location.hostname === "puzzlibris.github.io" && !testTraffic &&
+    navigator.globalPrivacyControl !== true;
   const key = "puzzlibris-analytics-choice";
   let active = false;
-  const gtag = (...args) => { window.dataLayer = window.dataLayer || []; window.dataLayer.push(args); };
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  const gtag = window.gtag;
+  const state = { enabled, reason: testTraffic ? "test-url-excluded" :
+    navigator.globalPrivacyControl === true ? "global-privacy-control" : enabled ? "ready" : "not-live-site",
+    consent: "unset", tag: "not-loaded", eventsQueued: 0 };
   function start() {
     if (!enabled || active) return;
     active = true;
+    state.consent = "yes";
+    state.tag = "loading";
+    gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+    gtag("consent", "update", { analytics_storage: "granted" });
     gtag("js", new Date());
     gtag("config", id, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
     const script = document.createElement("script");
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+    script.onload = () => { state.tag = "loaded"; };
+    script.onerror = () => { state.tag = "blocked-or-network-error"; };
     document.head.append(script);
     const page = { page_location: location.origin + location.pathname, page_title: document.title };
     if (document.documentElement.dataset.resourceId) {
@@ -23,17 +35,19 @@
       page.resource_category = document.documentElement.dataset.resourceCategory;
     }
     gtag("event", "page_view", page);
+    state.eventsQueued++;
   }
   function event(name, parameters) {
-    if (active) gtag("event", name, parameters);
+    if (active) { gtag("event", name, parameters); state.eventsQueued++; }
   }
   function setChoice(choice) {
     if (choice !== "yes" && choice !== "no") return;
     localStorage.setItem(key, choice);
+    state.consent = choice;
     if (choice === "yes") start();
     else if (active) location.reload();
   }
-  window.puzzlibrisAnalytics = { event, setChoice };
+  window.puzzlibrisAnalytics = { event, setChoice, status: () => ({ ...state }) };
   const recent = new Map();
   document.addEventListener("click", e => {
     const link = e.target.closest("a[data-track-action]");
@@ -48,7 +62,7 @@
   }, true);
   if (!enabled) return;
   if (localStorage.getItem(key) === "yes") { start(); return; }
-  if (localStorage.getItem(key) === "no") return;
+  if (localStorage.getItem(key) === "no") { state.consent = "no"; return; }
   const notice = document.createElement("aside");
   notice.className = "analytics-consent";
   notice.setAttribute("aria-label", "Optional analytics choice");
@@ -61,3 +75,4 @@
     notice.remove();
   });
 })();
+

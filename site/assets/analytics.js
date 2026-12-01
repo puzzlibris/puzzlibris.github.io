@@ -2,18 +2,34 @@
 (() => {
   "use strict";
   const id = document.documentElement.dataset.analyticsId || "";
+  const cloudflareToken = document.documentElement.dataset.cloudflareToken || "";
   const testTraffic = new URLSearchParams(location.search).has("puzzlibris_test");
+  const privateSignal = navigator.globalPrivacyControl === true;
   const enabled = /^G-[A-Z0-9]+$/.test(id) && location.protocol === "https:" &&
     location.hostname === "puzzlibris.github.io" && !testTraffic &&
-    navigator.globalPrivacyControl !== true;
+    !privateSignal;
   const key = "puzzlibris-analytics-choice";
+  const savedChoice = localStorage.getItem(key);
+  const cloudflareEnabled = /^[a-f0-9]{32}$/i.test(cloudflareToken) &&
+    location.protocol === "https:" && location.hostname === "puzzlibris.github.io" &&
+    !testTraffic && !privateSignal && navigator.doNotTrack !== "1" && savedChoice !== "no";
+  let cloudflareLoaded = false;
+  if (cloudflareEnabled) {
+    const beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.dataset.cfBeacon = JSON.stringify({ token: cloudflareToken });
+    document.head.append(beacon);
+    cloudflareLoaded = true;
+  }
   let active = false;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   const gtag = window.gtag;
   const state = { enabled, reason: testTraffic ? "test-url-excluded" :
     navigator.globalPrivacyControl === true ? "global-privacy-control" : enabled ? "ready" : "not-live-site",
-    consent: "unset", tag: "not-loaded", eventsQueued: 0 };
+    consent: savedChoice || "unset", tag: "not-loaded", eventsQueued: 0,
+    cloudflare: cloudflareLoaded ? "loaded" : "not-loaded" };
   function start() {
     if (!enabled || active) return;
     active = true;
@@ -45,7 +61,7 @@
     localStorage.setItem(key, choice);
     state.consent = choice;
     if (choice === "yes") start();
-    else if (active) location.reload();
+    else if (active || cloudflareLoaded) location.reload();
   }
   window.puzzlibrisAnalytics = { event, setChoice, status: () => ({ ...state }) };
   const recent = new Map();
@@ -61,12 +77,12 @@
     event(action, { resource_id: resource, resource_category: link.dataset.resourceCategory, transport_type: "beacon" });
   }, true);
   if (!enabled) return;
-  if (localStorage.getItem(key) === "yes") { start(); return; }
-  if (localStorage.getItem(key) === "no") { state.consent = "no"; return; }
+  if (savedChoice === "yes") { start(); return; }
+  if (savedChoice === "no") { state.consent = "no"; return; }
   const notice = document.createElement("aside");
   notice.className = "analytics-consent";
   notice.setAttribute("aria-label", "Optional analytics choice");
-  notice.innerHTML = '<p>Help us understand how the archive is used? Optional analytics counts visits and resource button clicks. <a href="/privacy/">Privacy details</a>.</p><div><button type="button" data-choice="yes">Allow analytics</button><button type="button" data-choice="no">No thanks</button></div>';
+  notice.innerHTML = '<p>Cookieless Cloudflare analytics counts aggregate visits unless you decline. Allow optional Google Analytics to count resource button clicks too. <a href="/privacy/">Privacy details</a>.</p><div><button type="button" data-choice="yes">Allow Google Analytics</button><button type="button" data-choice="no">Decline analytics</button></div>';
   document.body.append(notice);
   notice.addEventListener("click", e => {
     const choice = e.target.closest("[data-choice]")?.dataset.choice;
@@ -75,4 +91,3 @@
     notice.remove();
   });
 })();
-

@@ -1,0 +1,32 @@
+name: Verify Puzzlibris public Drive batch
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-puzzlibris-batch.yml']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    timeout-minutes: 12
+    steps:
+      - name: Verify anonymous downloads and SHA-256
+        shell: bash
+        run: |
+          set -euo pipefail
+          verify() {
+            local id="$1" expected="$2"
+            local file="$RUNNER_TEMP/${id}.pdf"
+            curl --fail --location --retry 2 --retry-delay 2 --max-time 180 --silent --show-error \
+              -A 'Mozilla/5.0' "https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t" -o "$file"
+            local actual size
+            actual="$(sha256sum "$file" | cut -d ' ' -f 1)"
+            size="$(wc -c < "$file")"
+            echo "ID=$id bytes=$size SHA256=$actual"
+            test "$actual" = "$expected"
+            rm -f "$file"
+          }
+          verify '18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K' 'ad5a4febfbf706d661d78cff72d3037f3047df6d9f49be6259a2e2e7caa57648'
+          verify '1VBZmuSQIcANH81e_goGykWQgMW37snPy' '7ea1a0d68da55d158a1a6ceaf2ad8be2b62b7cb6ef12998452872bceeee46e1c'
+          verify '1E68rJVObpdqv-JnuENlXQSetBm6Thfjj' '89182c54351a49a8361dd867654b9a7d38dac68ca7f458fd0d07419cf070458d'
+          verify '1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv' '48d323a19842a831c46b7d379f7f28176ade917d66836bfca811cce2946f1bbe'

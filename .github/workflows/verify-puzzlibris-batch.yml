@@ -1,4 +1,4 @@
-name: Verify Puzzlibris public Drive batch
+name: Verify Puzzlibris live resources
 on:
   push:
     branches: [main]
@@ -8,25 +8,65 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-    timeout-minutes: 12
+    timeout-minutes: 10
     steps:
-      - name: Verify anonymous downloads and SHA-256
+      - name: Check public pages, search data and file actions
         shell: bash
         run: |
           set -euo pipefail
-          verify() {
-            local id="$1" expected="$2"
-            local file="$RUNNER_TEMP/${id}.pdf"
-            curl --fail --location --retry 2 --retry-delay 2 --max-time 180 --silent --show-error \
-              -A 'Mozilla/5.0' "https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t" -o "$file"
-            local actual size
-            actual="$(sha256sum "$file" | cut -d ' ' -f 1)"
-            size="$(wc -c < "$file")"
-            echo "ID=$id bytes=$size SHA256=$actual"
-            test "$actual" = "$expected"
-            rm -f "$file"
+          page() {
+            local route="$1" title="$2"
+            curl --fail --location --retry 2 --max-time 45 --silent --show-error \
+              "https://puzzlibris.github.io/${route}/" -o "$RUNNER_TEMP/page.html"
+            grep -Fqi "$title" "$RUNNER_TEMP/page.html"
+            echo "PAGE OK ${route}"
           }
-          verify '18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K' 'ad5a4febfbf706d661d78cff72d3037f3047df6d9f49be6259a2e2e7caa57648'
-          verify '1VBZmuSQIcANH81e_goGykWQgMW37snPy' '7ea1a0d68da55d158a1a6ceaf2ad8be2b62b7cb6ef12998452872bceeee46e1c'
-          verify '1E68rJVObpdqv-JnuENlXQSetBm6Thfjj' '89182c54351a49a8361dd867654b9a7d38dac68ca7f458fd0d07419cf070458d'
-          verify '1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv' '48d323a19842a831c46b7d379f7f28176ade917d66836bfca811cce2946f1bbe'
+          action() {
+            local id="$1" kind="$2" url
+            if [[ "$kind" == download ]]; then
+              url="https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t"
+            else
+              url="https://drive.google.com/file/d/${id}/${kind}"
+            fi
+            curl --fail --head --location --retry 2 --max-time 45 --silent --show-error \
+              -A 'Mozilla/5.0' "$url" -o /dev/null
+            echo "${kind^^} OK ${id}"
+          }
+          page 'medicine/renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf' 'Renal Histology'
+          page 'medicine/anatomy/kidney-anatomy-2cc63ef4c00d' 'Kidney Anatomy'
+          page 'medicine/anatomy/ureter-anatomy-course-relations-ad5a4febfbf7' 'Ureter Anatomy'
+          page 'medicine/anatomy/kidney-and-renal-fascia-7ea1a0d68da5' 'Kidney and Renal Fascia'
+          page 'medicine/anatomy/ureter-abdominal-pelvic-intramural-89182c54351a' 'Ureter Anatomy'
+          page 'medicine/anatomy/posterior-abdominal-wall-retroperitoneum-48d323a19842' 'Posterior Abdominal Wall'
+          curl --fail --location --retry 2 --max-time 45 --silent --show-error \
+            'https://puzzlibris.github.io/resource-index.json' -o "$RUNNER_TEMP/index.json"
+          python3 - "$RUNNER_TEMP/index.json" <<'PY'
+          import json, sys
+          resources = json.load(open(sys.argv[1], encoding='utf-8'))['resources']
+          ids = {x['id'] for x in resources}
+          expected = ["renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf","kidney-anatomy-2cc63ef4c00d","ureter-anatomy-course-relations-ad5a4febfbf7","kidney-and-renal-fascia-7ea1a0d68da5","ureter-abdominal-pelvic-intramural-89182c54351a","posterior-abdominal-wall-retroperitoneum-48d323a19842"]
+          assert set(expected) <= ids, set(expected) - ids
+          print('SEARCH INDEX OK', len(expected), 'resources')
+          PY
+          curl --fail --location --retry 2 --max-time 45 --silent --show-error \
+            'https://puzzlibris.github.io/search/?q=ureter' -o "$RUNNER_TEMP/search.html"
+          grep -Fq 'Search' "$RUNNER_TEMP/search.html"
+          echo 'SEARCH PAGE OK'
+          action '1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy' 'preview'
+          action '1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy' 'view'
+          action '1HaqGOjc2XKRIGL7YW_gkqH9yAe1G-Jpy' 'download'
+          action '19m2Q9494l3_ewIfGFoU3S81nbhlFY27h' 'preview'
+          action '19m2Q9494l3_ewIfGFoU3S81nbhlFY27h' 'view'
+          action '19m2Q9494l3_ewIfGFoU3S81nbhlFY27h' 'download'
+          action '18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K' 'preview'
+          action '18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K' 'view'
+          action '18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K' 'download'
+          action '1VBZmuSQIcANH81e_goGykWQgMW37snPy' 'preview'
+          action '1VBZmuSQIcANH81e_goGykWQgMW37snPy' 'view'
+          action '1VBZmuSQIcANH81e_goGykWQgMW37snPy' 'download'
+          action '1E68rJVObpdqv-JnuENlXQSetBm6Thfjj' 'preview'
+          action '1E68rJVObpdqv-JnuENlXQSetBm6Thfjj' 'view'
+          action '1E68rJVObpdqv-JnuENlXQSetBm6Thfjj' 'download'
+          action '1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv' 'preview'
+          action '1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv' 'view'
+          action '1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv' 'download'

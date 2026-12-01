@@ -1,0 +1,63 @@
+/* Optional GA4 analytics. No Google request occurs until the visitor opts in. */
+(() => {
+  "use strict";
+  const id = document.documentElement.dataset.analyticsId || "";
+  const enabled = /^G-[A-Z0-9]+$/.test(id) && location.protocol === "https:" &&
+    location.hostname === "puzzlibris.github.io" && !new URLSearchParams(location.search).has("puzzlibris_test") &&
+    navigator.globalPrivacyControl !== true && navigator.doNotTrack !== "1";
+  const key = "puzzlibris-analytics-choice";
+  let active = false;
+  const gtag = (...args) => { window.dataLayer = window.dataLayer || []; window.dataLayer.push(args); };
+  function start() {
+    if (!enabled || active) return;
+    active = true;
+    gtag("js", new Date());
+    gtag("config", id, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+    document.head.append(script);
+    const page = { page_location: location.origin + location.pathname, page_title: document.title };
+    if (document.documentElement.dataset.resourceId) {
+      page.resource_id = document.documentElement.dataset.resourceId;
+      page.resource_category = document.documentElement.dataset.resourceCategory;
+    }
+    gtag("event", "page_view", page);
+  }
+  function event(name, parameters) {
+    if (active) gtag("event", name, parameters);
+  }
+  function setChoice(choice) {
+    if (choice !== "yes" && choice !== "no") return;
+    localStorage.setItem(key, choice);
+    if (choice === "yes") start();
+    else if (active) location.reload();
+  }
+  window.puzzlibrisAnalytics = { event, setChoice };
+  const recent = new Map();
+  document.addEventListener("click", e => {
+    const link = e.target.closest("a[data-track-action]");
+    if (!link || !active || e.defaultPrevented) return;
+    const action = link.dataset.trackAction;
+    if (!new Set(["resource_open", "resource_download_click"]).has(action)) return;
+    const resource = link.dataset.resourceId;
+    const now = Date.now();
+    if (now - (recent.get(action + resource) || 0) < 1500) return;
+    recent.set(action + resource, now);
+    event(action, { resource_id: resource, resource_category: link.dataset.resourceCategory, transport_type: "beacon" });
+  }, true);
+  if (!enabled) return;
+  if (localStorage.getItem(key) === "yes") { start(); return; }
+  if (localStorage.getItem(key) === "no") return;
+  const notice = document.createElement("aside");
+  notice.className = "analytics-consent";
+  notice.setAttribute("aria-label", "Optional analytics choice");
+  notice.innerHTML = '<p>Help us understand how the archive is used? Optional analytics counts visits and resource button clicks. <a href="/privacy/">Privacy details</a>.</p><div><button type="button" data-choice="yes">Allow analytics</button><button type="button" data-choice="no">No thanks</button></div>';
+  document.body.append(notice);
+  notice.addEventListener("click", e => {
+    const choice = e.target.closest("[data-choice]")?.dataset.choice;
+    if (!choice) return;
+    setChoice(choice);
+    notice.remove();
+  });
+})();

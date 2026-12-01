@@ -1,6 +1,62 @@
 {
   "resources": [
     {
+      "id": "ureter-anatomy-course-relations-ad5a4febfbf7",
+      "title": "Ureter Anatomy: Course, Relations and Clinical Correlations",
+      "description": "Scanned anatomy slides explaining the ureter's abdominal and pelvic course, relations, normal constrictions, intramural passage, blood supply, and clinical notes on ureteric stones.",
+      "author": "Uncredited",
+      "keywords": [
+        "ureter",
+        "renal pelvis",
+        "ureteric constrictions",
+        "ureteric stones",
+        "urinary anatomy"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-01",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K/view",
+      "download": "https://drive.google.com/uc?export=download&id=18qnbNr4xUvFxD_Vsb3EwvOFbmPYokG6K",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/ureter-anatomy-course-relations-ad5a4febfbf7/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
+      "text": ""
+    },
+    {
+      "id": "ureter-abdominal-pelvic-intramural-89182c54351a",
+      "title": "Ureter Anatomy: Abdominal, Pelvic and Intramural Parts",
+      "description": "Lecture slides by Dr. Elsayed Aly Metwally on ureter anatomy, renal pelvis, constrictions, abdominal and pelvic relations, vascular supply, drainage, and clinical questions about stones.",
+      "author": "Dr. Elsayed Aly Metwally",
+      "keywords": [
+        "ureter",
+        "renal pelvis",
+        "ureteric stones",
+        "pelvic ureter",
+        "urinary anatomy"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-01",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1E68rJVObpdqv-JnuENlXQSetBm6Thfjj/view",
+      "download": "https://drive.google.com/uc?export=download&id=1E68rJVObpdqv-JnuENlXQSetBm6Thfjj",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/ureter-abdominal-pelvic-intramural-89182c54351a/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
+      "text": ""
+    },
+    {
       "id": "renal-histology-nephron-and-glomerular-filtration-barrier-4b8cc51473bf",
       "title": "Renal Histology: Nephron and Glomerular Filtration Barrier",
       "description": "Lecture slides on nephron divisions, renal corpuscle structure, podocytes, and the three layers of the glomerular filtration barrier, with histology images and diagrams.",
@@ -26,6 +82,62 @@
         "medicine"
       ],
       "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "posterior-abdominal-wall-retroperitoneum-48d323a19842",
+      "title": "Posterior Abdominal Wall and Retroperitoneum",
+      "description": "Illustrated anatomy handout on the posterior abdominal wall, lumbar plexus, fascial layers, retroperitoneal spaces, embryology, CT correlations, and lumbar hernias.",
+      "author": "Uncredited",
+      "keywords": [
+        "posterior abdominal wall",
+        "retroperitoneum",
+        "lumbar plexus",
+        "fascia",
+        "anatomy"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-01",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv/view",
+      "download": "https://drive.google.com/uc?export=download&id=1f6Z9Q20sDI_dqP9psRIZiYA97Fg8e7qv",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/posterior-abdominal-wall-retroperitoneum-48d323a19842/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
+      "text": ""
+    },
+    {
+      "id": "kidney-and-renal-fascia-7ea1a0d68da5",
+      "title": "Urinary System Anatomy: Kidney and Renal Fascia",
+      "description": "Lecture slides by Dr. Elsayed Aly Metwally covering kidney position, relations, renal fascia, internal structure, vascular segments, blood supply, lymphatic drainage, and clinical correlations.",
+      "author": "Dr. Elsayed Aly Metwally",
+      "keywords": [
+        "kidney",
+        "renal fascia",
+        "urinary system",
+        "renal segments",
+        "renal vessels"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-01",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1VBZmuSQIcANH81e_goGykWQgMW37snPy/view",
+      "download": "https://drive.google.com/uc?export=download&id=1VBZmuSQIcANH81e_goGykWQgMW37snPy",
+      "rights": "Redistribution permission confirmed by the Puzzlibris owner.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/kidney-and-renal-fascia-7ea1a0d68da5/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
       "text": ""
     },
     {

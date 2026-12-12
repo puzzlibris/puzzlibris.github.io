@@ -83,7 +83,9 @@
   notice.className = "analytics-consent";
   notice.setAttribute("aria-label", "Optional analytics choice");
   notice.innerHTML = '<p>Cookieless Cloudflare analytics counts aggregate visits unless you decline. Allow optional Google Analytics to count resource button clicks too. <a href="/privacy/">Privacy details</a>.</p><div><button type="button" data-choice="yes">Allow Google Analytics</button><button type="button" data-choice="no">Decline analytics</button></div>';
-  document.body.append(notice);
+  const showNotice = () => document.body.append(notice);
+  if (document.body) showNotice();
+  else document.addEventListener("DOMContentLoaded", showNotice, { once: true });
   notice.addEventListener("click", e => {
     const choice = e.target.closest("[data-choice]")?.dataset.choice;
     if (!choice) return;

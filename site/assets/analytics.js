@@ -4,6 +4,7 @@
   const id = document.documentElement.dataset.analyticsId || "";
   const cloudflareToken = document.documentElement.dataset.cloudflareToken || "";
   const testTraffic = new URLSearchParams(location.search).has("puzzlibris_test");
+  const debugTraffic = new URLSearchParams(location.search).has("puzzlibris_debug");
   const privateSignal = navigator.globalPrivacyControl === true;
   const enabled = /^G-[A-Z0-9]+$/.test(id) && location.protocol === "https:" &&
     location.hostname === "puzzlibris.github.io" && !testTraffic &&
@@ -38,7 +39,8 @@
     gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
     gtag("consent", "update", { analytics_storage: "granted" });
     gtag("js", new Date());
-    gtag("config", id, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false });
+    gtag("config", id, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false,
+      ...(debugTraffic ? { debug_mode: true } : {}) });
     const script = document.createElement("script");
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
@@ -46,6 +48,7 @@
     script.onerror = () => { state.tag = "blocked-or-network-error"; };
     document.head.append(script);
     const page = { page_location: location.origin + location.pathname, page_title: document.title };
+    if (debugTraffic) page.debug_mode = true;
     if (document.documentElement.dataset.resourceId) {
       page.resource_id = document.documentElement.dataset.resourceId;
       page.resource_category = document.documentElement.dataset.resourceCategory;
@@ -54,7 +57,7 @@
     state.eventsQueued++;
   }
   function event(name, parameters) {
-    if (active) { gtag("event", name, parameters); state.eventsQueued++; }
+    if (active) { gtag("event", name, debugTraffic ? { ...parameters, debug_mode: true } : parameters); state.eventsQueued++; }
   }
   function setChoice(choice) {
     if (choice !== "yes" && choice !== "no") return;

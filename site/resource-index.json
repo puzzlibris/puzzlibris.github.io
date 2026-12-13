@@ -28,6 +28,60 @@
       "text": ""
     },
     {
+      "id": "spss-workshop-data-analysis-2-46d166cffc16",
+      "title": "SPSS Workshop - Data Analysis 2",
+      "description": "A 69-page SPSS workshop presentation continuing the 2026-2027 data analysis course. It provides a further sequence of applied statistics examples and SPSS workflow material for students.",
+      "author": "Uncredited",
+      "keywords": [
+        "spss",
+        "workshop",
+        "data",
+        "analysis",
+        "2"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/13gbyIW6IROJuF4gfot6GuGoM9Q8raduE/view",
+      "download": "https://drive.google.com/uc?export=download&id=13gbyIW6IROJuF4gfot6GuGoM9Q8raduE",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/research/spss-workshop-data-analysis-2-46d166cffc16/",
+      "subjects": [
+        "research"
+      ],
+      "subjectNames": "Research",
+      "text": ""
+    },
+    {
+      "id": "spss-workshop-data-analysis-1-3ccabd1d8e6d",
+      "title": "SPSS Workshop - Data Analysis 1",
+      "description": "A 66-page SPSS workshop presentation on data analysis for the 2026-2027 course. It forms the second workshop in the sequence and supports applied statistics practice with visual examples.",
+      "author": "Uncredited",
+      "keywords": [
+        "spss",
+        "workshop",
+        "data",
+        "analysis",
+        "1"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1oW6BMnWx87MbwNpjy0K1FZLZberhk3t-/view",
+      "download": "https://drive.google.com/uc?export=download&id=1oW6BMnWx87MbwNpjy0K1FZLZberhk3t-",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/research/spss-workshop-data-analysis-1-3ccabd1d8e6d/",
+      "subjects": [
+        "research"
+      ],
+      "subjectNames": "Research",
+      "text": ""
+    },
+    {
       "id": "spss-workshop-bivariate-analysis-and-hypothesis-tests-23a645f760ac",
       "title": "SPSS Workshop - Bivariate Analysis and Hypothesis Tests",
       "description": "Statistics workshop slides cover bivariate analysis, contingency tables, chi square and Fisher tests, McNemar tests, normality, and one sample comparisons. Worked examples show interpretation of SPSS output.",
@@ -47,6 +101,91 @@
       "rights": "Shared with permission of the Puzzlibris contributor, including figures.",
       "demo": false,
       "url": "https://puzzlibris.github.io/research/spss-workshop-bivariate-analysis-and-hypothesis-tests-23a645f760ac/",
+      "subjects": [
+        "research"
+      ],
+      "subjectNames": "Research",
+      "text": ""
+    },
+    {
+      "id": "spss-workshop-basics-and-statistical-tests-study-sheet-e75007fe4a21",
+      "title": "SPSS Workshop - Basics and Statistical Tests Study Sheet",
+      "description": "A seven-page study sheet built from three SPSS workshops. It summarizes variable types, descriptive analysis, common statistical tests, assumptions, menu paths, and practical choices for different study questions.",
+      "author": "Uncredited",
+      "keywords": [
+        "spss",
+        "workshop",
+        "basics",
+        "and",
+        "statistical",
+        "tests",
+        "study"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/13EQCSZOALhyIoLpfcQeF_90x63K8BRNY/view",
+      "download": "https://drive.google.com/uc?export=download&id=13EQCSZOALhyIoLpfcQeF_90x63K8BRNY",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/research/spss-workshop-basics-and-statistical-tests-study-sheet-e75007fe4a21/",
+      "subjects": [
+        "research"
+      ],
+      "subjectNames": "Research",
+      "text": ""
+    },
+    {
+      "id": "spss-statistical-test-picker-mind-map-cfb1c8fb9c0b",
+      "title": "SPSS Statistical Test Picker - Mind Map",
+      "description": "An eighteen-page visual guide to selecting statistical tests and following SPSS steps. It includes a master mind map, assumption checks, test profiles, summary tables, and a memory map.",
+      "author": "Uncredited",
+      "keywords": [
+        "spss",
+        "statistical",
+        "test",
+        "picker",
+        "mind",
+        "map"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1adRxVGb1IGRyQPUUqGLKf0wew7eOldHO/view",
+      "download": "https://drive.google.com/uc?export=download&id=1adRxVGb1IGRyQPUUqGLKf0wew7eOldHO",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/research/spss-statistical-test-picker-mind-map-cfb1c8fb9c0b/",
+      "subjects": [
+        "research"
+      ],
+      "subjectNames": "Research",
+      "text": ""
+    },
+    {
+      "id": "spss-basics-interface-and-menus-guide-3a6c688ad00a",
+      "title": "SPSS Basics - Interface and Menus Guide",
+      "description": "A seven-page beginner guide to IBM SPSS Statistics. It explains the main windows, Data View and Variable View, menus, toolbar controls, dialogs, a basic workflow, and reading output.",
+      "author": "Uncredited",
+      "keywords": [
+        "spss",
+        "basics",
+        "interface",
+        "and",
+        "menus",
+        "guide"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1e8zckqj1lY_a-uC-rAU2sa_UzpwTDKcL/view",
+      "download": "https://drive.google.com/uc?export=download&id=1e8zckqj1lY_a-uC-rAU2sa_UzpwTDKcL",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/research/spss-basics-interface-and-menus-guide-3a6c688ad00a/",
       "subjects": [
         "research"
       ],
@@ -158,6 +297,36 @@
       "text": ""
     },
     {
+      "id": "posterior-abdominal-wall-and-retroperitoneum-anatomy-lecture-cb86b78d97f3",
+      "title": "Posterior Abdominal Wall and Retroperitoneum - Anatomy Lecture",
+      "description": "An illustrated 46-page anatomy lecture on the posterior abdominal wall and retroperitoneum by Dr. Ramadan El Gharbawy. It provides regional anatomy material for medical and urinary system study.",
+      "author": "Dr. Ramadan El Gharbawy",
+      "keywords": [
+        "posterior",
+        "abdominal",
+        "wall",
+        "and",
+        "retroperitoneum",
+        "anatomy",
+        "lecture"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1cGWc0AjBmWbYqSu0vhVcokRhdAxNt0ye/view",
+      "download": "https://drive.google.com/uc?export=download&id=1cGWc0AjBmWbYqSu0vhVcokRhdAxNt0ye",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/posterior-abdominal-wall-and-retroperitoneum-anatomy-lecture-cb86b78d97f3/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
+      "text": ""
+    },
+    {
       "id": "posterior-abdominal-wall-anatomy-usrp-lecture-4789c483225e",
       "title": "Posterior Abdominal Wall Anatomy - USRP Lecture",
       "description": "An illustrated anatomy lecture on the posterior abdominal wall, retroperitoneum, abdominal aorta, major vessels, and regional relationships. Slides include labeled diagrams and anatomical descriptions for urinary system study.",
@@ -209,6 +378,34 @@
       "text": ""
     },
     {
+      "id": "neuroscience-practical-revision-labeled-structures-a8675331d914",
+      "title": "Neuroscience Practical Revision - Labeled Structures",
+      "description": "A 16-slide neuroscience practical revision deck with labeled anatomy images and answer prompts. It supports identification of spinal cord sections and other nervous system structures in a practical examination setting.",
+      "author": "Uncredited",
+      "keywords": [
+        "neuroscience",
+        "practical",
+        "revision",
+        "labeled",
+        "structures"
+      ],
+      "type": "PowerPoint",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1VpR9V1w6SsuA0laoUgA1axwmhoPadNP9/view",
+      "download": "https://drive.google.com/uc?export=download&id=1VpR9V1w6SsuA0laoUgA1axwmhoPadNP9",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/anatomy/neuroscience-practical-revision-labeled-structures-a8675331d914/",
+      "subjects": [
+        "medicine",
+        "anatomy"
+      ],
+      "subjectNames": "Health & Medicine / Anatomy",
+      "text": ""
+    },
+    {
       "id": "nephrotic-syndrome-renal-pathology-review-56ae18cfc4d3",
       "title": "Nephrotic Syndrome - Renal Pathology Review",
       "description": "Teaching slides review podocyte injury, heavy proteinuria, causes of nephrotic syndrome, and related glomerular diseases. Clinical summaries and microscopy images support identification of renal pathological patterns.",
@@ -235,6 +432,33 @@
       "text": ""
     },
     {
+      "id": "nephritic-syndrome-group-discussion-outline-5b75f4cb6a82",
+      "title": "Nephritic Syndrome - Group Discussion Outline",
+      "description": "A concise group discussion outline listing nephritic diseases and study prompts for clinical picture, pathogenesis, microscopy, prognosis, and classification. Covers post-infectious glomerulonephritis, rapidly progressive disease, IgA nephropathy, and Alport syndrome.",
+      "author": "Uncredited",
+      "keywords": [
+        "nephritic",
+        "syndrome",
+        "group",
+        "discussion",
+        "outline"
+      ],
+      "type": "Word",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1weWiX3D0zQ6j_B-p5Mv8ail7gvXDMHV0/view",
+      "download": "https://drive.google.com/uc?export=download&id=1weWiX3D0zQ6j_B-p5Mv8ail7gvXDMHV0",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/nephritic-syndrome-group-discussion-outline-5b75f4cb6a82/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
       "id": "nephritic-syndrome-glomerular-disease-review-452122399f67",
       "title": "Nephritic Syndrome - Glomerular Disease Review",
       "description": "Teaching slides introduce nephritic syndrome, its clinical features, serologic markers, and causes of inflammatory glomerular disease. Light and electron microscopy figures illustrate pathological changes and immune deposits.",
@@ -253,6 +477,62 @@
       "rights": "Shared with permission of the Puzzlibris contributor, including figures.",
       "demo": false,
       "url": "https://puzzlibris.github.io/medicine/nephritic-syndrome-glomerular-disease-review-452122399f67/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "neisseria-meningitidis-and-listeria-monocytogenes-microbiology-c168444eada5",
+      "title": "Neisseria meningitidis and Listeria monocytogenes - Microbiology",
+      "description": "An annotated Beirut Arab University microbiology lecture on Neisseria meningitidis and Listeria monocytogenes. The 25-page PDF supports revision of bacterial characteristics, disease, diagnosis, prevention, and treatment.",
+      "author": "Dr. Mazen Zaylaa",
+      "keywords": [
+        "neisseria",
+        "meningitidis",
+        "and",
+        "listeria",
+        "monocytogenes",
+        "microbiology"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/164_W8VDWGQLlmSZfdT85ICUQwV9XGKxM/view",
+      "download": "https://drive.google.com/uc?export=download&id=164_W8VDWGQLlmSZfdT85ICUQwV9XGKxM",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/neisseria-meningitidis-and-listeria-monocytogenes-microbiology-c168444eada5/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "lower-urinary-tract-symptoms-pbl-case-cfc497c052c2",
+      "title": "Lower Urinary Tract Symptoms - PBL Case",
+      "description": "A four-page problem-based learning case about an older patient with lower urinary tract symptoms and associated medical history. The staged clinical prompts support group discussion and differential diagnosis.",
+      "author": "Uncredited",
+      "keywords": [
+        "lower",
+        "urinary",
+        "tract",
+        "symptoms",
+        "pbl",
+        "case"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1-GTa3Nu3Nfd8tBS4kuzJsJeHiPEkAzZd/view",
+      "download": "https://drive.google.com/uc?export=download&id=1-GTa3Nu3Nfd8tBS4kuzJsJeHiPEkAzZd",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/lower-urinary-tract-symptoms-pbl-case-cfc497c052c2/",
       "subjects": [
         "medicine"
       ],
@@ -312,6 +592,85 @@
       "text": ""
     },
     {
+      "id": "diuretics-pharmacology-lecture-4b930c9e94bd",
+      "title": "Diuretics - Pharmacology Lecture",
+      "description": "A pharmacology lecture on diuretic drugs, presented as a 45-page PDF for medical course study. It introduces the topic in slide format and supports review of drug classes and clinical use.",
+      "author": "Uncredited",
+      "keywords": [
+        "diuretics",
+        "pharmacology",
+        "lecture"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1lOcxmzEH-BlNKQb7uN2bYzjUWtmPPc8D/view",
+      "download": "https://drive.google.com/uc?export=download&id=1lOcxmzEH-BlNKQb7uN2bYzjUWtmPPc8D",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/diuretics-pharmacology-lecture-4b930c9e94bd/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "blood-pressure-measurement-clinical-skills-3903aa965300",
+      "title": "Blood Pressure Measurement - Clinical Skills",
+      "description": "A clinical skills presentation on blood pressure measurement strategies and office technique. It reviews ambulatory and self-measurement, cuff size, patient positioning, timing, equipment, and practical sources of measurement error.",
+      "author": "Dr. Rabab Khalil",
+      "keywords": [
+        "blood",
+        "pressure",
+        "measurement",
+        "clinical",
+        "skills"
+      ],
+      "type": "PowerPoint",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1OJnLNOD2OBP7epxiKltpjJ4m5aR1MDwD/view",
+      "download": "https://drive.google.com/uc?export=download&id=1OJnLNOD2OBP7epxiKltpjJ4m5aR1MDwD",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/blood-pressure-measurement-clinical-skills-3903aa965300/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "biostatistics-and-spss-high-yield-practice-26b341583f0d",
+      "title": "Biostatistics and SPSS - High-Yield Practice",
+      "description": "A nine-page practice set of biostatistics and SPSS case questions with explanations and a compact summary. It reviews variable types, hypothesis testing, statistical test selection, and output interpretation.",
+      "author": "Uncredited",
+      "keywords": [
+        "biostatistics",
+        "and",
+        "spss",
+        "high-yield",
+        "practice"
+      ],
+      "type": "PDF",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1nrG9Xpo6EoIsm0ypL9_OrmEOo1iOvH6o/view",
+      "download": "https://drive.google.com/uc?export=download&id=1nrG9Xpo6EoIsm0ypL9_OrmEOo1iOvH6o",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/research/biostatistics-and-spss-high-yield-practice-26b341583f0d/",
+      "subjects": [
+        "research"
+      ],
+      "subjectNames": "Research",
+      "text": ""
+    },
+    {
       "id": "arterial-blood-gas-interpretation-notes-408220b0dfa6",
       "title": "Arterial Blood Gas Interpretation Notes",
       "description": "Concise handwritten study notes on interpreting arterial blood gases, acid base disorders, anion gap, compensation, and mixed metabolic or respiratory patterns. Includes reference ranges, worked relationships, and a summary table for practice.",
@@ -332,6 +691,60 @@
       "rights": "Shared with permission of the Puzzlibris contributor, including figures.",
       "demo": false,
       "url": "https://puzzlibris.github.io/medicine/arterial-blood-gas-interpretation-notes-408220b0dfa6/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "approach-to-hematuria-clinical-skills-354811ea48e0",
+      "title": "Approach to Hematuria - Clinical Skills",
+      "description": "A clinical skills slide deck covering visible and microscopic hematuria, urinary causes, focused history, urinalysis interpretation, and investigation. It distinguishes glomerular from other sources using practical clinical clues.",
+      "author": "Dr. Rabab Khalil",
+      "keywords": [
+        "approach",
+        "to",
+        "hematuria",
+        "clinical",
+        "skills"
+      ],
+      "type": "PowerPoint",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1xL_B_F8E1S9eAZMTwXjJM2SMyGaIkRK9/view",
+      "download": "https://drive.google.com/uc?export=download&id=1xL_B_F8E1S9eAZMTwXjJM2SMyGaIkRK9",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/approach-to-hematuria-clinical-skills-354811ea48e0/",
+      "subjects": [
+        "medicine"
+      ],
+      "subjectNames": "Health & Medicine",
+      "text": ""
+    },
+    {
+      "id": "approach-to-edema-clinical-skills-e88f323fe387",
+      "title": "Approach to Edema - Clinical Skills",
+      "description": "A clinical skills slide deck covering the definition and mechanisms of edema, common causes, focused history, examination, and investigation. Includes visual explanations and practical diagnostic distinctions for medical students.",
+      "author": "Dr. Rabab Khalil",
+      "keywords": [
+        "approach",
+        "to",
+        "edema",
+        "clinical",
+        "skills"
+      ],
+      "type": "PowerPoint",
+      "language": "en",
+      "date": "2026-12-13",
+      "provider": "google-drive",
+      "preview": "https://drive.google.com/file/d/1e9g1clBivSTGWigYP2HFcoRxVAdsEbU8/view",
+      "download": "https://drive.google.com/uc?export=download&id=1e9g1clBivSTGWigYP2HFcoRxVAdsEbU8",
+      "rights": "Public redistribution authorized by the project owner for this BAU/course batch.",
+      "demo": false,
+      "url": "https://puzzlibris.github.io/medicine/approach-to-edema-clinical-skills-e88f323fe387/",
       "subjects": [
         "medicine"
       ],
